@@ -16,7 +16,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_HPVFkuwkEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HPVFk-wkEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_HPI4UOwkEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_HPI4UOwkEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HPTQYewkEfGwmcW3nrC4Uw" x="174" y="14" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_N0llgOwoEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -29,7 +29,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_N0mMlOwoEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_N0mMlewoEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_N0b0gOwoEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_N0b0gOwoEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_N0llgewoEfGwmcW3nrC4Uw" x="174" y="98" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_Wwg-sOwoEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -42,7 +42,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_WwhlwewoEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WwhlwuwoEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_WwZp8OwoEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_WwZp8OwoEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Wwg-sewoEfGwmcW3nrC4Uw" x="174" y="182" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_aCEPAOwoEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -55,7 +55,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_aCEPB-woEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCEPCOwoEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_aB7FEOwoEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_aB7FEOwoEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aCEPAewoEfGwmcW3nrC4Uw" x="174" y="266" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_dUNVMOwoEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -68,7 +68,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_dUNVN-woEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dUNVOOwoEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_dUEyUOwoEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_dUEyUOwoEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_dUNVMewoEfGwmcW3nrC4Uw" x="174" y="350" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_sRE9IOwoEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -81,7 +81,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_sRFkNOwoEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sRFkNewoEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_rI8QYOwoEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_rI8QYOwoEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sRE9IewoEfGwmcW3nrC4Uw" x="174" y="434" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_oipmwOwsEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -94,7 +94,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_oiqN1ewsEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oiqN1uwsEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_oigc0OwsEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_oigc0OwsEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oipmwewsEfGwmcW3nrC4Uw" x="174" y="518" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_r27a8OwsEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -107,7 +107,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_r28CBewsEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_r28CBuwsEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_r2y4EOwsEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_r2y4EOwsEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_r27a8ewsEfGwmcW3nrC4Uw" x="174" y="602" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_uESDUOwsEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -120,7 +120,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_uESqYuwsEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uESqY-wsEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_uEI5YOwsEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_uEI5YOwsEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uESDUewsEfGwmcW3nrC4Uw" x="174" y="686" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_wFlMsOwsEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -133,7 +133,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_wFlMt-wsEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wFlMuOwsEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_wFcp0OwsEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_wFcp0OwsEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wFlMsewsEfGwmcW3nrC4Uw" x="174" y="770" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_TK7JUOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -146,7 +146,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_TK7JV-wuEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TK7JWOwuEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_TK234OwuEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_TK234OwuEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TK7JUewuEfGwmcW3nrC4Uw" x="174" y="854" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_HorDkOwtEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -159,7 +159,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_HorDl-wtEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HorDmOwtEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_Hoh5oOwtEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_Hoh5oOwtEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HorDkewtEfGwmcW3nrC4Uw" x="174" y="938" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_Gr22AOwtEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -172,7 +172,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_Gr22B-wtEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Gr22COwtEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_GrtsEOwtEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_GrtsEOwtEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Gr22AewtEfGwmcW3nrC4Uw" x="174" y="1022" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_AP7UYOwtEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -185,7 +185,7 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_AP7UZ-wtEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_AP7UaOwtEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_APugEOwtEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_APugEOwtEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_AP7UYewtEfGwmcW3nrC4Uw" x="174" y="1106" width="300" height="64"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_MsrTgOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -198,12 +198,12 @@
           <styles xmi:type="notation:FilteringStyle" xmi:id="_MsrTh-wuEfGwmcW3nrC4Uw"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MsrTiOwuEfGwmcW3nrC4Uw"/>
         </children>
-        <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_Mslz8OwuEfGwmcW3nrC4Uw"/>
+        <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_Mslz8OwuEfGwmcW3nrC4Uw"/>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MsrTgewuEfGwmcW3nrC4Uw" x="174" y="1190" width="300" height="64"/>
       </children>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sWzj8ewjEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:Component" href="Applied%20Soatware%20engeneering.uml#_sWT0sOwjEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Component" href="Applied%20Software%20Engineering.uml#_sWT0sOwjEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sWsPMewjEfGwmcW3nrC4Uw" x="640" y="380" width="620" height="2400"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_ARiNAOwkEfGwmcW3nrC4Uw" type="Actor_Shape">
@@ -219,7 +219,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_ARi0FuwkEfGwmcW3nrC4Uw" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_ARi0F-wkEfGwmcW3nrC4Uw" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_ARaRMOwkEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_ARaRMOwkEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ARiNAewkEfGwmcW3nrC4Uw" x="220" y="1580" width="81" height="81"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_hmfbAOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -232,7 +232,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_hmfbB-wuEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hmfbCOwuEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_hmaigOwuEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_hmaigOwuEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_hmfbAewuEfGwmcW3nrC4Uw" x="814" y="1654" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_XXbmAOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -245,7 +245,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_XXbmB-wuEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_XXbmCOwuEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_XXXUkOwuEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_XXXUkOwuEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_XXbmAewuEfGwmcW3nrC4Uw" x="814" y="1738" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_6CIVYOwsEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -258,7 +258,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_6CIVZ-wsEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_6CIVaOwsEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_6CAZkOwsEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_6CAZkOwsEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_6CIVYewsEfGwmcW3nrC4Uw" x="814" y="1822" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_cy8zgOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -271,7 +271,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_cy8zh-wuEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cy8ziOwuEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_cy4iEOwuEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_cy4iEOwuEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cy8zgewuEfGwmcW3nrC4Uw" x="814" y="1906" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_mPhboOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -284,7 +284,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_mPhbp-wuEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mPhbqOwuEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_mPcjIOwuEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_mPcjIOwuEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mPhboewuEfGwmcW3nrC4Uw" x="814" y="1990" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_kM0kEOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -297,7 +297,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_kM0kF-wuEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kM0kGOwuEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_kMvrkOwuEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_kMvrkOwuEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kM0kEewuEfGwmcW3nrC4Uw" x="814" y="2074" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_i9jUkOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -310,7 +310,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_i9jUl-wuEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_i9jUmOwuEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_i9ecEOwuEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_i9ecEOwuEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_i9jUkewuEfGwmcW3nrC4Uw" x="814" y="2158" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_7KazIOwsEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -323,7 +323,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_7KazJ-wsEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7KazKOwsEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_7KRpMOwsEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_7KRpMOwsEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7KazIewsEfGwmcW3nrC4Uw" x="814" y="2242" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_460IAOwsEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -336,7 +336,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_460vFuwsEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_460vF-wsEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_46qXAOwsEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_46qXAOwsEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_460vEOwsEfGwmcW3nrC4Uw" x="814" y="2326" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_eR6E0OwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -349,7 +349,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_eR6r4uwuEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eR6r4-wuEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_eRywEOwuEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_eRywEOwuEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eR6E0ewuEfGwmcW3nrC4Uw" x="814" y="2410" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_fzMRYOwuEfGwmcW3nrC4Uw" type="UseCase_Shape_CCN">
@@ -362,7 +362,7 @@
       <styles xmi:type="notation:FilteringStyle" xmi:id="_fzMRZ-wuEfGwmcW3nrC4Uw"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fzMRaOwuEfGwmcW3nrC4Uw"/>
     </children>
-    <element xmi:type="uml:UseCase" href="Applied%20Soatware%20engeneering.uml#_fzHY4OwuEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:UseCase" href="Applied%20Software%20Engineering.uml#_fzHY4OwuEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_fzMRYewuEfGwmcW3nrC4Uw" x="814" y="2494" width="300" height="64"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_0k3rYOxAEfGwmcW3nrC4Uw" type="Actor_Shape">
@@ -378,7 +378,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_0k4SduxAEfGwmcW3nrC4Uw" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_0k4Sd-xAEfGwmcW3nrC4Uw" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_0kyy4OxAEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_0kyy4OxAEfGwmcW3nrC4Uw"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_0k3rYexAEfGwmcW3nrC4Uw" x="1700" y="960" width="60" height="80"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_vMRMYOyrEfGiKKVo9vzCyQ" type="Actor_Shape">
@@ -394,7 +394,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_vMTBluyrEfGiKKVo9vzCyQ" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_vMTBl-yrEfGiKKVo9vzCyQ" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_vL5Y8OyrEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_vL5Y8OyrEfGiKKVo9vzCyQ"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_vMRMYeyrEfGiKKVo9vzCyQ" x="1340" y="420"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_zrL1cOywEfGiKKVo9vzCyQ" type="Actor_Shape">
@@ -410,7 +410,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_zrL1eOywEfGiKKVo9vzCyQ" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_zrL1eeywEfGiKKVo9vzCyQ" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_zrKnUOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_zrKnUOywEfGiKKVo9vzCyQ"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zrL1ceywEfGiKKVo9vzCyQ" x="1640" y="540"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_QZXRIOyxEfGiKKVo9vzCyQ" type="Actor_Shape">
@@ -426,7 +426,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_QZX4NOyxEfGiKKVo9vzCyQ" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_QZX4NeyxEfGiKKVo9vzCyQ" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_QZWDAOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_QZWDAOyxEfGiKKVo9vzCyQ"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QZXRIeyxEfGiKKVo9vzCyQ" x="1680" y="720"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_rND9IOyxEfGiKKVo9vzCyQ" type="Actor_Shape">
@@ -442,7 +442,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_rND9KOyxEfGiKKVo9vzCyQ" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_rNEkMOyxEfGiKKVo9vzCyQ" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_rNCH8OyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_rNCH8OyxEfGiKKVo9vzCyQ"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rND9IeyxEfGiKKVo9vzCyQ" x="1740" y="2240" width="61" height="61"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_wNct0OyxEfGiKKVo9vzCyQ" type="Actor_Shape">
@@ -458,7 +458,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_wNdU5uyxEfGiKKVo9vzCyQ" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_wNdU5-yxEfGiKKVo9vzCyQ" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_wNbfsOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_wNbfsOyxEfGiKKVo9vzCyQ"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wNct0eyxEfGiKKVo9vzCyQ" x="1720" y="1460" width="81" height="81"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_9GdnoOyxEfGiKKVo9vzCyQ" type="Actor_Shape">
@@ -474,7 +474,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_9GdnqOyxEfGiKKVo9vzCyQ" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_9GdnqeyxEfGiKKVo9vzCyQ" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_9GZ9QOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_9GZ9QOyxEfGiKKVo9vzCyQ"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9GdnoeyxEfGiKKVo9vzCyQ" x="1700" y="1300" width="61" height="61"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_DIHoEOyyEfGiKKVo9vzCyQ" type="Actor_Shape">
@@ -490,7 +490,7 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_DIHoGOyyEfGiKKVo9vzCyQ" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_DIHoGeyyEfGiKKVo9vzCyQ" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_DIGZ8OyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_DIGZ8OyyEfGiKKVo9vzCyQ"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DIHoEeyyEfGiKKVo9vzCyQ" x="1720" y="1940" width="81" height="61"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_LjvJgOyyEfGiKKVo9vzCyQ" type="Actor_Shape">
@@ -506,15 +506,15 @@
     <children xmi:type="notation:DecorationNode" xmi:id="_LjvJiOyyEfGiKKVo9vzCyQ" type="Actor_FloatingNameLabel">
       <layoutConstraint xmi:type="notation:Location" xmi:id="_LjvJieyyEfGiKKVo9vzCyQ" y="15"/>
     </children>
-    <element xmi:type="uml:Actor" href="Applied%20Soatware%20engeneering.uml#_LjuicOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Actor" href="Applied%20Software%20Engineering.uml#_LjuicOyyEfGiKKVo9vzCyQ"/>
     <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LjvJgeyyEfGiKKVo9vzCyQ" x="1740" y="2460" width="81" height="81"/>
   </children>
   <styles xmi:type="notation:StringValueStyle" xmi:id="_O95wQewjEfGwmcW3nrC4Uw" name="diagram_compatibility_version" stringValue="1.4.0"/>
   <styles xmi:type="notation:DiagramStyle" xmi:id="_O95wQuwjEfGwmcW3nrC4Uw"/>
   <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_O95wQ-wjEfGwmcW3nrC4Uw" diagramKindId="org.eclipse.papyrus.uml.diagram.useCase">
-    <owner xmi:type="uml:Model" href="Applied%20Soatware%20engeneering.uml#_5r31sNYsEfG9SYXXlScGQA"/>
+    <owner xmi:type="uml:Model" href="Applied%20Software%20Engineering.uml#_5r31sNYsEfG9SYXXlScGQA"/>
   </styles>
-  <element xmi:type="uml:Model" href="Applied%20Soatware%20engeneering.uml#_5r31sNYsEfG9SYXXlScGQA"/>
+  <element xmi:type="uml:Model" href="Applied%20Software%20Engineering.uml#_5r31sNYsEfG9SYXXlScGQA"/>
   <edges xmi:type="notation:Connector" xmi:id="_kFIMMOwkEfGwmcW3nrC4Uw" type="Association_Edge" source="_ARiNAOwkEfGwmcW3nrC4Uw" target="_HPTQYOwkEfGwmcW3nrC4Uw">
     <children xmi:type="notation:DecorationNode" xmi:id="_kFIMM-wkEfGwmcW3nrC4Uw" type="Association_NameLabel">
       <styles xmi:type="notation:BooleanValueStyle" xmi:id="_g3kZIOwmEfGwmcW3nrC4Uw" name="IS_UPDATED_POSITION" booleanValue="true"/>
@@ -525,7 +525,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_kFIzQewkEfGwmcW3nrC4Uw" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_kFIMMewkEfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_kE6w0OwkEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_kE6w0OwkEfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_kFIMMuwkEfGwmcW3nrC4Uw" points="[121, 320, -643984, -643984]$[240, 237, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_kFk4IOwkEfGwmcW3nrC4Uw" id="(1.0,0.49382716049382713)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_kFk4IewkEfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
@@ -540,7 +540,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_ZPKl4-w9EfGwmcW3nrC4Uw" x="2" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_ZPJ-0ew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_ZPD4MOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_ZPD4MOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZPJ-0uw9EfGwmcW3nrC4Uw" points="[340, 231, -643984, -643984]$[920, 224, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZPYBQOw9EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZPYBQew9EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
@@ -555,7 +555,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_agdOpuw9EfGwmcW3nrC4Uw" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_agdOoew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_agcAgOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_agcAgOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_agdOouw9EfGwmcW3nrC4Uw" points="[298, 200, -643984, -643984]$[900, 305, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_agm_oOw9EfGwmcW3nrC4Uw" id="(0.0,0.49382716049382713)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_agm_oew9EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
@@ -570,7 +570,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_bhDI9uw9EfGwmcW3nrC4Uw" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_bhDI8ew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_bhBTwOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_bhBTwOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_bhDI8uw9EfGwmcW3nrC4Uw" points="[240, 1521, -643984, -643984]$[841, 360, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bhOIEOw9EfGwmcW3nrC4Uw" id="(0.24691358024691357,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_bhOIEew9EfGwmcW3nrC4Uw" id="(0.0,0.4375)"/>
@@ -585,7 +585,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_fiQUkuw9EfGwmcW3nrC4Uw" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_fiPtgew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_fiN4UOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_fiN4UOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fiPtguw9EfGwmcW3nrC4Uw" points="[260, 1521, -643984, -643984]$[840, 448, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fiZegOw9EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fiZegew9EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
@@ -600,7 +600,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_oICeo-w9EfGwmcW3nrC4Uw" x="1" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_oIB3kew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_oH-0QOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_oH-0QOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_oIB3kuw9EfGwmcW3nrC4Uw" points="[160, 201, -643984, -643984]$[840, 532, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_oIS9UOw9EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_oIS9Uew9EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
@@ -615,7 +615,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_tzaGBuw9EfGwmcW3nrC4Uw" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_tzaGAew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_tzWboOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_tzWboOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tzaGAuw9EfGwmcW3nrC4Uw" points="[180, 201, -643984, -643984]$[840, 616, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tzrLwOw9EfGwmcW3nrC4Uw" id="(0.7407407407407407,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tzrLwew9EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
@@ -630,7 +630,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_uveFo-w9EfGwmcW3nrC4Uw" x="2" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_uvdekew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_uvZ0MOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_uvZ0MOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uvdekuw9EfGwmcW3nrC4Uw" points="[160, 201, -643984, -643984]$[840, 700, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uvukUOw9EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uvukUew9EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
@@ -645,7 +645,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_vi9_Iew9EfGwmcW3nrC4Uw" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_vi9YEew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_vi7i4Ow9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_vi7i4Ow9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_vi9YEuw9EfGwmcW3nrC4Uw" points="[841, 780, -643984, -643984]$[160, 201, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_vjPr8Ow9EfGwmcW3nrC4Uw" id="(0.0,0.4375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_vjPr8ew9EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -660,7 +660,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_xPekRuw9EfGwmcW3nrC4Uw" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_xPekQew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_xPbg8Ow9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_xPbg8Ow9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xPekQuw9EfGwmcW3nrC4Uw" points="[840, 868, -643984, -643984]$[160, 201, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xPvC8Ow9EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xPvC8ew9EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -675,7 +675,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_yv51Nuw9EfGwmcW3nrC4Uw" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_yv51Mew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_yv0VoOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_yv0VoOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_yv51Muw9EfGwmcW3nrC4Uw" points="[719, 941, -643984, -643984]$[382, 538, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ywJFwOw9EfGwmcW3nrC4Uw" id="(0.0,0.359375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ywJFwew9EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -690,7 +690,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_1az8Ruw9EfGwmcW3nrC4Uw" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_1az8Qew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_1aw48Ow9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_1aw48Ow9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1az8Quw9EfGwmcW3nrC4Uw" points="[200, 621, -643984, -643984]$[200, 970, -643984, -643984]$[984, 970, -643984, -643984]$[984, 1002, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1bDz4Ow9EfGwmcW3nrC4Uw" id="(0.24691358024691357,0.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1bDz4ew9EfGwmcW3nrC4Uw" id="(0.5,0.0)"/>
@@ -703,7 +703,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_4BRoNuw9EfGwmcW3nrC4Uw" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_4BRoMew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_4BNWwOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_4BNWwOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_4BRoMuw9EfGwmcW3nrC4Uw" points="[322, 202, 322, 202]$[322, 202, 322, 202]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4BjVAOw9EfGwmcW3nrC4Uw" id="(0.0,0.53125)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4Bj8EOw9EfGwmcW3nrC4Uw" id="(0.025718608169440244,0.03255813953488372)"/>
@@ -718,7 +718,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_-S0exuw9EfGwmcW3nrC4Uw" x="-2" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_-S0ewew9EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_-SyCgOw9EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_-SyCgOw9EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_-S0ewuw9EfGwmcW3nrC4Uw" points="[16, -9, -642, -591]$[658, 582, 0, 0]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-TFkgOw9EfGwmcW3nrC4Uw" id="(0.0188953488372093,0.9513888888888888)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-TFkgew9EfGwmcW3nrC4Uw" id="(0.0,0.328125)"/>
@@ -733,7 +733,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_BcxSRuw-EfGwmcW3nrC4Uw" x="2" y="-16"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_BcxSQew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_BcuO8Ow-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_BcuO8Ow-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_BcxSQuw-EfGwmcW3nrC4Uw" points="[836, 1280, -643984, -643984]$[200, 621, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BdBJ4Ow-EfGwmcW3nrC4Uw" id="(0.0,0.40625)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_BdBJ4ew-EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -746,7 +746,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_DyUNU-w-EfGwmcW3nrC4Uw" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_DyTmQew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_DyRxEOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_DyRxEOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_DyTmQuw-EfGwmcW3nrC4Uw" points="[719, 1327, -643984, -643984]$[291, 806, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DymhMOw-EfGwmcW3nrC4Uw" id="(0.02,0.359375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_DymhMew-EfGwmcW3nrC4Uw" id="(0.20060331825037708,0.06705539358600583)"/>
@@ -761,7 +761,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_KJ-S8-w-EfGwmcW3nrC4Uw" x="1" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_KJ9r4ew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_KJ4MUOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_KJ4MUOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_KJ9r4uw-EfGwmcW3nrC4Uw" points="[849, 1440, -643984, -643984]$[200, 621, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_KKR08Ow-EfGwmcW3nrC4Uw" id="(0.0,0.359375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_KKR08ew-EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -776,7 +776,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_LFW9Juw-EfGwmcW3nrC4Uw" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_LFW9Iew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_LFVH8Ow-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_LFVH8Ow-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_LFW9Iuw-EfGwmcW3nrC4Uw" points="[840, 1529, -643984, -643984]$[200, 621, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_LFqfIOw-EfGwmcW3nrC4Uw" id="(0.0,0.359375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_LFqfIew-EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -791,7 +791,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_Pt3ZU-w-EfGwmcW3nrC4Uw" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_Pt2yQew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_Pt09EOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_Pt09EOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Pt2yQuw-EfGwmcW3nrC4Uw" points="[840, 1620, -643984, -643984]$[280, 1921, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PuLiYOw-EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_PuLiYew-EfGwmcW3nrC4Uw" id="(0.9876543209876543,1.0)"/>
@@ -806,7 +806,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_ZdcdBuw-EfGwmcW3nrC4Uw" x="1" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_ZdcdAew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_ZdaAwOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_ZdaAwOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZdcdAuw-EfGwmcW3nrC4Uw" points="[840, 1704, -643984, -643984]$[300, 1721, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Zdv_AOw-EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Zdv_Aew-EfGwmcW3nrC4Uw" id="(0.9876543209876543,1.0)"/>
@@ -819,7 +819,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_btIns-w-EfGwmcW3nrC4Uw" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_btIAoew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_btGLcOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_btGLcOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_btIAouw-EfGwmcW3nrC4Uw" points="[14, 4, -557, -80]$[563, 84, -8, 0]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_btcJsOw-EfGwmcW3nrC4Uw" id="(0.054365733113673806,0.990979381443299)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_btcJsew-EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
@@ -834,7 +834,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_d6w85uw-EfGwmcW3nrC4Uw" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_d6w84ew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_d6vuwOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_d6vuwOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_d6w84uw-EfGwmcW3nrC4Uw" points="[840, 2040, -643984, -643984]$[260, 1721, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_d7FF8Ow-EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_d7FF8ew-EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -849,7 +849,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_fBU8Vuw-EfGwmcW3nrC4Uw" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_fBU8Uew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_fBTHIOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_fBTHIOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_fBU8Uuw-EfGwmcW3nrC4Uw" points="[841, 2120, -643984, -643984]$[260, 1721, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fBoeUOw-EfGwmcW3nrC4Uw" id="(0.0,0.4375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_fBoeUew-EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -864,7 +864,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_gAyONuw-EfGwmcW3nrC4Uw" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_gAyOMew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_gAvx8Ow-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_gAvx8Ow-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gAyOMuw-EfGwmcW3nrC4Uw" points="[840, 2208, -643984, -643984]$[260, 1721, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gBG-UOw-EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gBG-Uew-EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -879,7 +879,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_iQEJNuw-EfGwmcW3nrC4Uw" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_iQEJMew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_iQCUAOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_iQCUAOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_iQEJMuw-EfGwmcW3nrC4Uw" points="[840, 2292, -643984, -643984]$[260, 1721, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_iQY5UOw-EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_iQY5Uew-EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -894,7 +894,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_jQymZuw-EfGwmcW3nrC4Uw" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_jQymYew-EfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_jQwKIOw-EfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_jQwKIOw-EfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_jQymYuw-EfGwmcW3nrC4Uw" points="[840, 2376, -643984, -643984]$[260, 1721, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jRHWgOw-EfGwmcW3nrC4Uw" id="(0.0,0.5)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jRHWgew-EfGwmcW3nrC4Uw" id="(0.49382716049382713,1.0)"/>
@@ -909,7 +909,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_M5z18OxBEfGwmcW3nrC4Uw" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_M5yn0exBEfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_M5shMOxBEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_M5shMOxBEfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_M5yn0uxBEfGwmcW3nrC4Uw" points="[1500, 160, -643984, -643984]$[1140, 524, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_M6ub8OxBEfGwmcW3nrC4Uw" id="(0.0,0.25)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_M6ub8exBEfGwmcW3nrC4Uw" id="(1.0,0.625)"/>
@@ -922,7 +922,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_SZJzhuxBEfGwmcW3nrC4Uw" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_SZJzgexBEfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_SZET8OxBEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_SZET8OxBEfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_SZJzguxBEfGwmcW3nrC4Uw" points="[-15, 4, 1020, -206]$[-361, 272, 674, 62]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_SZl4YOxBEfGwmcW3nrC4Uw" id="(0.9638242894056848,0.03324808184143223)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_SZl4YexBEfGwmcW3nrC4Uw" id="(1.0,0.375)"/>
@@ -935,7 +935,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_eBquw-xBEfGwmcW3nrC4Uw" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_eBqHsexBEfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_eBkoIOxBEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_eBkoIOxBEfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eBqHsuxBEfGwmcW3nrC4Uw" points="[-14, 6, 1014, -375]$[-360, 442, 668, 61]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eCB7IOxBEfGwmcW3nrC4Uw" id="(0.9638242894056848,0.03324808184143223)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eCB7IexBEfGwmcW3nrC4Uw" id="(1.0,0.375)"/>
@@ -948,7 +948,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_gNqFNuxBEfGwmcW3nrC4Uw" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_gNqFMexBEfGwmcW3nrC4Uw"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_gNlzwOxBEfGwmcW3nrC4Uw"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_gNlzwOxBEfGwmcW3nrC4Uw"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gNqFMuxBEfGwmcW3nrC4Uw" points="[-14, 17, 1016, -402]$[-360, 488, 670, 69]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gOADcOxBEfGwmcW3nrC4Uw" id="(0.9946666666666667,0.13174946004319654)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gOADcexBEfGwmcW3nrC4Uw" id="(1.0,0.5)"/>
@@ -961,7 +961,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_xHHvguyrEfGiKKVo9vzCyQ" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_xHHIceyrEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_xG_MoOyrEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_xG_MoOyrEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xHHIcuyrEfGiKKVo9vzCyQ" points="[1340, 440, -643984, -643984]$[1120, 444, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xHmQoOyrEfGiKKVo9vzCyQ" id="(0.0,0.4)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_xHmQoeyrEfGiKKVo9vzCyQ" id="(1.0,0.375)"/>
@@ -974,7 +974,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_0l6KluyrEfGiKKVo9vzCyQ" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_0l6KkeyrEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_0l15IOyrEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_0l15IOyrEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_0l6KkuyrEfGiKKVo9vzCyQ" points="[-12, 2, 928, 630]$[-280, -224, 660, 404]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_0mW2gOyrEfGiKKVo9vzCyQ" id="(0.9543973941368078,0.19402985074626866)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_0mW2geyrEfGiKKVo9vzCyQ" id="(1.0,0.5)"/>
@@ -987,7 +987,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_1zx2duysEfGiKKVo9vzCyQ" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_1zx2ceysEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_1zsW4OysEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_1zsW4OysEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1zx2cuysEfGiKKVo9vzCyQ" points="[-7, -40, -4, 1]$[-7, -45, -4, -4]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_10OiYOysEfGiKKVo9vzCyQ" id="(0.9832214765100671,0.5373134328358209)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_10OiYeysEfGiKKVo9vzCyQ" id="(1.0,1.0)"/>
@@ -1002,7 +1002,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_2gVaduysEfGiKKVo9vzCyQ" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_2gVaceysEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_2gSXIOysEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_2gSXIOysEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_2gVacuysEfGiKKVo9vzCyQ" points="[548, 84, -643984, -643984]$[423, -9, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_2gxfUOysEfGiKKVo9vzCyQ" id="(0.0,0.25)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_2gxfUeysEfGiKKVo9vzCyQ" id="(1.0,1.0)"/>
@@ -1017,7 +1017,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_eFzd4-yvEfGiKKVo9vzCyQ" x="1" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_eFy20eyvEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_eFt-UOyvEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_eFt-UOyvEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eFy20uyvEfGiKKVo9vzCyQ" points="[548, 84, -643984, -643984]$[537, 86, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eGXekOyvEfGiKKVo9vzCyQ" id="(0.0,0.25)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_eGXekeyvEfGiKKVo9vzCyQ" id="(1.0,1.0)"/>
@@ -1032,7 +1032,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_89vbZuyvEfGiKKVo9vzCyQ" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_89vbYeyvEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_89rxAOyvEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_89rxAOyvEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_89vbYuyvEfGiKKVo9vzCyQ" points="[1120, 1120, -643984, -643984]$[1400, 840, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_8-GnwOyvEfGiKKVo9vzCyQ" id="(1.0,0.4375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_8-GnweyvEfGiKKVo9vzCyQ" id="(0.0,0.25)"/>
@@ -1047,7 +1047,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_Al7DAOywEfGiKKVo9vzCyQ" x="-1" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_Al6b8eywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_Al3_sOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_Al3_sOywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Al6b8uywEfGiKKVo9vzCyQ" points="[1120, 1200, -643984, -643984]$[1400, 840, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_AmN98OywEfGiKKVo9vzCyQ" id="(1.0,0.375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_AmN98eywEfGiKKVo9vzCyQ" id="(0.0,0.25)"/>
@@ -1062,7 +1062,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_J5LXE-ywEfGiKKVo9vzCyQ" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_J5KwAeywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_J5ITwOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_J5ITwOywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_J5KwAuywEfGiKKVo9vzCyQ" points="[1113, 2360, -643984, -643984]$[1400, 840, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_J5gHMOywEfGiKKVo9vzCyQ" id="(1.0,0.53125)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_J5gHMeywEfGiKKVo9vzCyQ" id="(0.0,0.25)"/>
@@ -1075,7 +1075,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_Oj29g-ywEfGiKKVo9vzCyQ" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_Oj2WceywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_OjysEOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_OjysEOywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Oj2WcuywEfGiKKVo9vzCyQ" points="[338, 869, -643984, -643984]$[577, 133, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_OkOJ4OywEfGiKKVo9vzCyQ" id="(0.8866666666666667,0.09375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_OkOJ4eywEfGiKKVo9vzCyQ" id="(1.0,0.6218487394957983)"/>
@@ -1088,7 +1088,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_UQ0gU-ywEfGiKKVo9vzCyQ" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_UQz5QeywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_UQvn0OywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_UQvn0OywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UQz5QuywEfGiKKVo9vzCyQ" points="[338, 838, -643984, -643984]$[545, 256, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_URNh4OywEfGiKKVo9vzCyQ" id="(1.0,0.375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_URNh4eywEfGiKKVo9vzCyQ" id="(1.0,1.0)"/>
@@ -1103,7 +1103,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_W_a0luywEfGiKKVo9vzCyQ" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_W_a0keywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_W_YYUOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_W_YYUOywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_W_a0kuywEfGiKKVo9vzCyQ" points="[1113, 1360, -643984, -643984]$[1257, 1597, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_W_wy0OywEfGiKKVo9vzCyQ" id="(0.9733333333333334,0.25)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_W_wy0eywEfGiKKVo9vzCyQ" id="(0.4968152866242038,0.4970911441499677)"/>
@@ -1118,7 +1118,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_iqBaguywEfGiKKVo9vzCyQ" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_iqAzceywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_ip9wIOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_ip9wIOywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_iqAzcuywEfGiKKVo9vzCyQ" points="[1120, 1460, -643984, -643984]$[1400, 840, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_iqZN8OywEfGiKKVo9vzCyQ" id="(1.0,0.5)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_iqZN8eywEfGiKKVo9vzCyQ" id="(0.0,0.25)"/>
@@ -1133,7 +1133,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_oQUUpuywEfGiKKVo9vzCyQ" x="-2" y="-16"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_oQUUoeywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_oQQqQOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_oQQqQOywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_oQUUouywEfGiKKVo9vzCyQ" points="[1117, 1280, -643984, -643984]$[1400, 840, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_oQsIEOywEfGiKKVo9vzCyQ" id="(1.0,0.3125)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_oQsIEeywEfGiKKVo9vzCyQ" id="(0.0,0.25)"/>
@@ -1146,7 +1146,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_qS7FluywEfGiKKVo9vzCyQ" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_qS7FkeywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_qS4pUOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_qS4pUOywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_qS7FkuywEfGiKKVo9vzCyQ" points="[332, 834, -643984, -643984]$[547, 145, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qTUuMOywEfGiKKVo9vzCyQ" id="(0.9933333333333333,0.34375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qTUuMeywEfGiKKVo9vzCyQ" id="(1.0,1.0)"/>
@@ -1161,7 +1161,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_sV5p8-ywEfGiKKVo9vzCyQ" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_sV5C4eywEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_sV2moOywEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_sV2moOywEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_sV5C4uywEfGiKKVo9vzCyQ" points="[1113, 1940, -643984, -643984]$[1400, 840, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_sWPoMOywEfGiKKVo9vzCyQ" id="(1.0,0.53125)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_sWPoMeywEfGiKKVo9vzCyQ" id="(0.0,0.25)"/>
@@ -1176,7 +1176,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_FUmjM-yxEfGiKKVo9vzCyQ" x="2" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_FUl8IeyxEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_FUiRwOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_FUiRwOyxEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FUl8IuyxEfGiKKVo9vzCyQ" points="[1118, 700, -643984, -643984]$[1400, 600, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FU9IgOyxEfGiKKVo9vzCyQ" id="(1.0,0.4375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FU9IgeyxEfGiKKVo9vzCyQ" id="(0.0,0.4)"/>
@@ -1191,7 +1191,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_i_1dBuyxEfGiKKVo9vzCyQ" x="-1" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_i_1dAeyxEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_i_xLkOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_i_xLkOyxEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_i_1dAuyxEfGiKKVo9vzCyQ" points="[1120, 956, -643984, -643984]$[1420, 720, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jAPFoOyxEfGiKKVo9vzCyQ" id="(1.0,0.5625)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jAPFoeyxEfGiKKVo9vzCyQ" id="(0.0,0.4)"/>
@@ -1206,7 +1206,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_lymfluyxEfGiKKVo9vzCyQ" x="-2" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_lymfkeyxEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_lykDUOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_lykDUOyxEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lymfkuyxEfGiKKVo9vzCyQ" points="[1120, 1620, -643984, -643984]$[1460, 960, -643984, -643984]$[1500, 710, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ly9E4OyxEfGiKKVo9vzCyQ" id="(1.0,0.375)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ly9E4eyxEfGiKKVo9vzCyQ" id="(0.6666666666666666,1.0)"/>
@@ -1221,7 +1221,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_tgQHw-yxEfGiKKVo9vzCyQ" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_tgPgseyxEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_tgNEcOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_tgNEcOyxEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tgPgsuyxEfGiKKVo9vzCyQ" points="[1440, 2300, -643984, -643984]$[1113, 2360, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tgpwYOyxEfGiKKVo9vzCyQ" id="(0.0,0.32786885245901637)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tgpwYeyxEfGiKKVo9vzCyQ" id="(1.0,0.53125)"/>
@@ -1236,7 +1236,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_yHSkU-yxEfGiKKVo9vzCyQ" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_yHR9QeyxEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_yHPhAOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_yHPhAOyxEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_yHR9QuyxEfGiKKVo9vzCyQ" points="[1420, 1521, -643984, -643984]$[1118, 1540, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_yHpwsOyxEfGiKKVo9vzCyQ" id="(0.49382716049382713,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_yHpwseyxEfGiKKVo9vzCyQ" id="(1.0,0.4375)"/>
@@ -1251,7 +1251,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_6GczRuyxEfGiKKVo9vzCyQ" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_6GczQeyxEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_6GaXAOyxEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_6GaXAOyxEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_6GczQuyxEfGiKKVo9vzCyQ" points="[1420, 1521, -643984, -643984]$[1120, 1460, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_6G0msOyxEfGiKKVo9vzCyQ" id="(0.49382716049382713,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_6G0mseyxEfGiKKVo9vzCyQ" id="(1.0,0.5)"/>
@@ -1266,7 +1266,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_A3xWFuyyEfGiKKVo9vzCyQ" y="-19"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_A3xWEeyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_A3tEoOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_A3tEoOyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_A3xWEuyyEfGiKKVo9vzCyQ" points="[1380, 1360, -643984, -643984]$[1120, 1376, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_A4MM0OyyEfGiKKVo9vzCyQ" id="(0.0,0.6557377049180327)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_A4MM0eyyEfGiKKVo9vzCyQ" id="(1.0,0.5625)"/>
@@ -1281,7 +1281,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_GIfo0-yyEfGiKKVo9vzCyQ" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_GIfBweyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_GIdMkOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_GIdMkOyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_GIfBwuyyEfGiKKVo9vzCyQ" points="[1420, 1980, -643984, -643984]$[1100, 1475, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_GI7GoOyyEfGiKKVo9vzCyQ" id="(0.0,0.32786885245901637)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_GI7GoeyyEfGiKKVo9vzCyQ" id="(0.9333333333333333,1.0)"/>
@@ -1296,7 +1296,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_I6lV8-yyEfGiKKVo9vzCyQ" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_I6ku4eyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_I6iSoOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_I6iSoOyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_I6ku4uyyEfGiKKVo9vzCyQ" points="[1100, 2008, -643984, -643984]$[1420, 1980, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_I6--kOyyEfGiKKVo9vzCyQ" id="(1.0,0.15625)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_I6--keyyEfGiKKVo9vzCyQ" id="(0.0,0.32786885245901637)"/>
@@ -1311,7 +1311,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_VjUYFuyyEfGiKKVo9vzCyQ" x="-1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_VjUYEeyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_VjQtsOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_VjQtsOyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_VjUYEuyyEfGiKKVo9vzCyQ" points="[1113, 2440, -643984, -643984]$[1440, 2540, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VjunwOyyEfGiKKVo9vzCyQ" id="(1.0,0.46875)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VjunweyyEfGiKKVo9vzCyQ" id="(0.0,0.49382716049382713)"/>
@@ -1326,7 +1326,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_djSfVeyyEfGiKKVo9vzCyQ" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_djSfUOyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_djON4OyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_djON4OyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_djSfUeyyEfGiKKVo9vzCyQ" points="[1111, 2520, -643984, -643984]$[1440, 2540, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_djt9IOyyEfGiKKVo9vzCyQ" id="(1.0,0.40625)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_djt9IeyyEfGiKKVo9vzCyQ" id="(0.0,0.49382716049382713)"/>
@@ -1341,7 +1341,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_ief1E-yyEfGiKKVo9vzCyQ" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_iefOAeyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_ieaVgOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_ieaVgOyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_iefOAuyyEfGiKKVo9vzCyQ" points="[1100, 1699, -643984, -643984]$[1440, 2540, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ie5dsOyyEfGiKKVo9vzCyQ" id="(1.0,0.71875)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ie5dseyyEfGiKKVo9vzCyQ" id="(0.0,0.49382716049382713)"/>
@@ -1354,7 +1354,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_kYqbtuyyEfGiKKVo9vzCyQ" y="-20"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_kYqbseyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_kYnYYOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_kYnYYOyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_kYqbsuyyEfGiKKVo9vzCyQ" points="[-17, -15, 968, 2312]$[-344, -1907, 641, 420]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_kZF5gOyyEfGiKKVo9vzCyQ" id="(0.9618528610354223,0.9838709677419355)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_kZF5geyyEfGiKKVo9vzCyQ" id="(0.9333333333333333,0.734375)"/>
@@ -1369,7 +1369,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_oa9MduyyEfGiKKVo9vzCyQ" x="1" y="-18"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_oa9MceyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_oa5iEOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_oa5iEOyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_oa9McuyyEfGiKKVo9vzCyQ" points="[1480, 2500, -643984, -643984]$[1080, 2210, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_obXcIOyyEfGiKKVo9vzCyQ" id="(0.49382716049382713,0.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_obXcIeyyEfGiKKVo9vzCyQ" id="(0.8866666666666667,1.0)"/>
@@ -1384,7 +1384,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_rpZeYuyyEfGiKKVo9vzCyQ" x="1" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_rpY3UeyyEfGiKKVo9vzCyQ"/>
-    <element xmi:type="uml:Association" href="Applied%20Soatware%20engeneering.uml#_rpV0AOyyEfGiKKVo9vzCyQ"/>
+    <element xmi:type="uml:Association" href="Applied%20Software%20Engineering.uml#_rpV0AOyyEfGiKKVo9vzCyQ"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_rpY3UuyyEfGiKKVo9vzCyQ" points="[1080, 2126, -643984, -643984]$[1480, 2500, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_rp08MOyyEfGiKKVo9vzCyQ" id="(0.8866666666666667,1.0)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_rp08MeyyEfGiKKVo9vzCyQ" id="(0.49382716049382713,0.0)"/>
