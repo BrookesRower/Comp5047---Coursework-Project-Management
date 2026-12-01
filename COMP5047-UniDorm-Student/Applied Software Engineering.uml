@@ -462,4 +462,36 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_rpXCIuyyEfGiKKVo9vzCyQ" name="accommodation office system" type="_LjuicOyyEfGiKKVo9vzCyQ" association="_rpV0AOyyEfGiKKVo9vzCyQ"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_rpXCI-yyEfGiKKVo9vzCyQ" name="view rent schedule and payment history" type="_kMvrkOwuEfGwmcW3nrC4Uw" association="_rpV0AOyyEfGiKKVo9vzCyQ"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_4mwTwO0BEfGEz9LL_1Zx8g" name="Authenticate Student" node="_AAL_cO0CEfGEz9LL_1Zx8g _bNrrgO0CEfGEz9LL_1Zx8g _xqJRgO0CEfGEz9LL_1Zx8g _4mjsMO0REfGEz9LL_1Zx8g _7uP14O0REfGEz9LL_1Zx8g _AzfRYO0SEfGEz9LL_1Zx8g _P_qgoO0SEfGEz9LL_1Zx8g _TNS6QO0SEfGEz9LL_1Zx8g _WWff0O0SEfGEz9LL_1Zx8g _W7DlcO0SEfGEz9LL_1Zx8g _S9bx8O0VEfGEz9LL_1Zx8g _g-lmQO0aEfG3XIN8A3BtKA">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_0x-x4O0SEfGEz9LL_1Zx8g" target="_bNrrgO0CEfGEz9LL_1Zx8g" source="_AAL_cO0CEfGEz9LL_1Zx8g"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_1veU4O0SEfGEz9LL_1Zx8g" target="_xqJRgO0CEfGEz9LL_1Zx8g" source="_bNrrgO0CEfGEz9LL_1Zx8g"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_3_aXMO0SEfGEz9LL_1Zx8g" target="_7uP14O0REfGEz9LL_1Zx8g" source="_xqJRgO0CEfGEz9LL_1Zx8g"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_DIeWUO0TEfGEz9LL_1Zx8g" target="_P_qgoO0SEfGEz9LL_1Zx8g" source="_7uP14O0REfGEz9LL_1Zx8g"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_decisionInFlow20261201" target="_S9bx8O0VEfGEz9LL_1Zx8g" source="_TNS6QO0SEfGEz9LL_1Zx8g"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_decisionYesFlow20261201" target="_WWff0O0SEfGEz9LL_1Zx8g" source="_S9bx8O0VEfGEz9LL_1Zx8g">
+      <guard xmi:type="uml:LiteralString" xmi:id="_decisionYesGuard20261201" value="Yes"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_decisionNoFlow20261201" target="_W7DlcO0SEfGEz9LL_1Zx8g" source="_S9bx8O0VEfGEz9LL_1Zx8g">
+      <guard xmi:type="uml:LiteralString" xmi:id="_decisionNoGuard20261201" value="No"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_endSuccessFlow20261201" target="_AzfRYO0SEfGEz9LL_1Zx8g" source="_WWff0O0SEfGEz9LL_1Zx8g"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_endErrorFlow20261201" target="_AzfRYO0SEfGEz9LL_1Zx8g" source="_W7DlcO0SEfGEz9LL_1Zx8g"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_NTiGAO0cEfG6JO2Qi9gNow" target="_g-lmQO0aEfG3XIN8A3BtKA" source="_AzfRYO0SEfGEz9LL_1Zx8g"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_N63y0O0cEfG6JO2Qi9gNow" target="_g-lmQO0aEfG3XIN8A3BtKA" source="_4mjsMO0REfGEz9LL_1Zx8g"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_sNsP4O0CEfGEz9LL_1Zx8g" name="Student" node="_bNrrgO0CEfGEz9LL_1Zx8g _xqJRgO0CEfGEz9LL_1Zx8g"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_z6TYcO0REfGEz9LL_1Zx8g" name="Student Mobile App" node="_4mjsMO0REfGEz9LL_1Zx8g _7uP14O0REfGEz9LL_1Zx8g _AzfRYO0SEfGEz9LL_1Zx8g"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_No9H8O0SEfGEz9LL_1Zx8g" name="University SSO" node="_P_qgoO0SEfGEz9LL_1Zx8g _TNS6QO0SEfGEz9LL_1Zx8g _WWff0O0SEfGEz9LL_1Zx8g _W7DlcO0SEfGEz9LL_1Zx8g _S9bx8O0VEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_AAL_cO0CEfGEz9LL_1Zx8g" outgoing="_0x-x4O0SEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_bNrrgO0CEfGEz9LL_1Zx8g" name="Open the Student Mobile App" incoming="_0x-x4O0SEfGEz9LL_1Zx8g" outgoing="_1veU4O0SEfGEz9LL_1Zx8g" inPartition="_sNsP4O0CEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_xqJRgO0CEfGEz9LL_1Zx8g" name="Enter Student Credentials" incoming="_1veU4O0SEfGEz9LL_1Zx8g" outgoing="_3_aXMO0SEfGEz9LL_1Zx8g" inPartition="_sNsP4O0CEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_4mjsMO0REfGEz9LL_1Zx8g" name="Tap Sign In" outgoing="_N63y0O0cEfG6JO2Qi9gNow" inPartition="_z6TYcO0REfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_7uP14O0REfGEz9LL_1Zx8g" name="Send Credentials to University SSO" incoming="_3_aXMO0SEfGEz9LL_1Zx8g" outgoing="_DIeWUO0TEfGEz9LL_1Zx8g" inPartition="_z6TYcO0REfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_AzfRYO0SEfGEz9LL_1Zx8g" name="Display Authentication Result" incoming="_endErrorFlow20261201 _endSuccessFlow20261201" outgoing="_NTiGAO0cEfG6JO2Qi9gNow" inPartition="_z6TYcO0REfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_P_qgoO0SEfGEz9LL_1Zx8g" name="Receive Sign-In Request" incoming="_DIeWUO0TEfGEz9LL_1Zx8g" inPartition="_No9H8O0SEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_TNS6QO0SEfGEz9LL_1Zx8g" name="Validate Student Credentials" outgoing="_decisionInFlow20261201" inPartition="_No9H8O0SEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_WWff0O0SEfGEz9LL_1Zx8g" name="Grant Student Access" incoming="_decisionYesFlow20261201" outgoing="_endSuccessFlow20261201" inPartition="_No9H8O0SEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_W7DlcO0SEfGEz9LL_1Zx8g" name="Show Authentication Error" incoming="_decisionNoFlow20261201" outgoing="_endErrorFlow20261201" inPartition="_No9H8O0SEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_S9bx8O0VEfGEz9LL_1Zx8g" name="Credentials valid?" incoming="_decisionInFlow20261201" outgoing="_decisionYesFlow20261201 _decisionNoFlow20261201" inPartition="_No9H8O0SEfGEz9LL_1Zx8g"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_g-lmQO0aEfG3XIN8A3BtKA" name="End" incoming="_NTiGAO0cEfG6JO2Qi9gNow _N63y0O0cEfG6JO2Qi9gNow"/>
+  </packagedElement>
 </uml:Model>
